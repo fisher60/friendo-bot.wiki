@@ -1,5 +1,3 @@
-# Contribution Guide
-
 ### Creating a New Command
 
 To create commands we use [Cogs](https://discordpy.readthedocs.io/en/latest/ext/commands/cogs.html). If your command is small and fits into an existing cog, then it is preferred you put your command into the existing structure. Otherwise you should create a new cog. 
